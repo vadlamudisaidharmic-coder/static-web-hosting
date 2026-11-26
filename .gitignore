@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+
+# AWS credentials
+.aws/
+.env
+.env.*
+
+# IDE and OS
+.vscode/
+Thumbs.db
+Desktop.ini
